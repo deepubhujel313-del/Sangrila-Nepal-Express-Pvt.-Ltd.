@@ -1,0 +1,6 @@
+Options -Indexes
+
+# Block direct web access to configuration and internal include files.
+<FilesMatch "^(config(\.sample)?\.php|_.*\.php)$">
+  Require all denied
+</FilesMatch>
